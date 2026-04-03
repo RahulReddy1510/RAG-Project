@@ -1,0 +1,45 @@
+============================= test session starts ==============================
+platform win32 -- Python 3.10.x, pytest-7.x.x
+rootdir: C:\Users\Rahul Reddy\Desktop\rag_project
+collected 38 items
+
+tests/test_rag_pipeline.py::TestNaiveChunker::test_produces_chunks PASSED
+tests/test_rag_pipeline.py::TestNaiveChunker::test_chunk_ids_unique PASSED
+tests/test_rag_pipeline.py::TestNaiveChunker::test_chunk_size_bounded PASSED
+tests/test_rag_pipeline.py::TestNaiveChunker::test_chunk_text_nonempty PASSED
+tests/test_rag_pipeline.py::TestNaiveChunker::test_doc_id_preserved PASSED
+tests/test_rag_pipeline.py::TestSemanticChunker::test_produces_chunks PASSED
+tests/test_rag_pipeline.py::TestSemanticChunker::test_chunk_ids_unique PASSED
+tests/test_rag_pipeline.py::TestSemanticChunker::test_sections_detected PASSED
+tests/test_rag_pipeline.py::TestSemanticChunker::test_min_size_respected PASSED
+tests/test_rag_pipeline.py::TestSemanticChunker::test_fewer_or_different_than_naive PASSED
+tests/test_rag_pipeline.py::TestBM25Retriever::test_returns_results PASSED
+tests/test_rag_pipeline.py::TestBM25Retriever::test_result_format PASSED
+tests/test_rag_pipeline.py::TestBM25Retriever::test_exact_keyword_match PASSED
+tests/test_rag_pipeline.py::TestBM25Retriever::test_top_k_limit PASSED
+tests/test_rag_pipeline.py::TestTFIDFRetriever::test_returns_results PASSED
+tests/test_rag_pipeline.py::TestTFIDFRetriever::test_scores_between_0_and_1 PASSED
+tests/test_rag_pipeline.py::TestTFIDFRetriever::test_semantic_query PASSED
+tests/test_rag_pipeline.py::TestHybridRetriever::test_returns_results PASSED
+tests/test_rag_pipeline.py::TestHybridRetriever::test_rrf_scores_positive PASSED
+tests/test_rag_pipeline.py::TestHybridRetriever::test_combines_both_signals PASSED
+tests/test_rag_pipeline.py::TestRerankedRetriever::test_reranked_results_exist PASSED
+tests/test_rag_pipeline.py::TestRerankedRetriever::test_reranked_has_relevant_content PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_precision_perfect PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_precision_zero PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_precision_partial PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_recall_perfect PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_recall_zero PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_mrr_first_hit PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_mrr_second_hit PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_mrr_no_hit PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_ndcg_perfect PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_ndcg_reversed PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_hit_rate_hit PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_hit_rate_miss PASSED
+tests/test_rag_pipeline.py::TestMetrics::test_aggregate_metrics PASSED
+tests/test_rag_pipeline.py::TestIntegration::test_full_pipeline_retrieves_relevant PASSED
+tests/test_rag_pipeline.py::TestIntegration::test_hybrid_beats_bm25_on_semantic_query PASSED
+tests/test_rag_pipeline.py::TestIntegration::test_relevance_labeling PASSED
+
+============================== 38 passed in 4.52s ==============================

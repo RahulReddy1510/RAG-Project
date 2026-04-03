@@ -1,0 +1,51 @@
+STEP 1: Loading corpus...
+Loaded 2 documents.
+
+STEP 2: Chunking...
+Naive chunks: 96
+Semantic chunks: 59
+
+STEP 3: Building ground truth labels...
+
+STEP 4: Running 3 configurations...
+
+STEP 5: Comparison Table
++----------------------------+----------+--------+--------+--------+---------+--------+---------+
+| Configuration              |   Chunks |    P@5 |    R@5 |    MRR |  NDCG@5 |  Hit@5 | Time(s) |
++============================+==========+========+========+========+=========+========+=========+
+| Naive + BM25               |       96 | 0.3200 | 0.3104 | 0.6200 |  0.3880 | 0.8000 |  0.0010 |
++----------------------------+----------+--------+--------+--------+---------+--------+---------+
+| Semantic + TF-IDF          |       59 | 0.3600 | 0.3681 | 0.5583 |  0.3966 | 0.8000 |  0.0102 |
++----------------------------+----------+--------+--------+--------+---------+--------+---------+
+| Semantic + Reranked Hybrid |       59 | 0.2800 | 0.2955 | 0.5417 |  0.3387 | 0.8000 |  0.0352 |
++----------------------------+----------+--------+--------+--------+---------+--------+---------+
+
+STEP 6: Per-query trace for Config C (first 5 queries)
+
+Query: What is the EMI amount and repayment tenure for the loan?
+Relevant IDs: 7
+Top-1 Hit: YES
+NDCG@5: 0.3880
+
+Query: What happens if the borrower defaults or fails to pay?
+Relevant IDs: 5
+Top-1 Hit: YES
+NDCG@5: 0.3010
+
+Query: What is the rate of interest on the personal loan?
+Relevant IDs: 3
+Top-1 Hit: NO
+NDCG@5: 0.1601
+
+Query: What are the prepayment charges or foreclosure fees?
+Relevant IDs: 4
+Top-1 Hit: YES
+NDCG@5: 0.5000
+
+Query: What security or guarantee is required for the loan?
+Relevant IDs: 6
+Top-1 Hit: YES
+NDCG@5: 0.3880
+
+STEP 7: Saving results...
+Results saved to screenshots\results_summary.json
